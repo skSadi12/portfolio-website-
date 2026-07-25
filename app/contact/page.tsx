@@ -3,20 +3,20 @@ import { PageHero } from "@/components/PageHero";
 import { profile } from "@/data/portfolio";
 
 const projectFit = [
-  "MERN / PERN full stack apps",
-  "DevOps, VPS, AWS and cloud deployment",
-  "AI tools, lead generation and SaaS automation",
-  "Medical, HR, sports, tour and payment systems",
+  "Responsive business websites",
+  "Modern React & Next.js applications",
+  "Landing pages and portfolio websites",
+  "Admin dashboards and frontend UI development",
 ];
 
 export default function ContactPage() {
   return (
     <main className="page-main">
       <PageHero
-        eyebrow="Contact"
-        title="Let's build your next full stack system"
-        description="Available for SaaS products, dashboards, AI automation, server deployment, payment gateway integration, and long-term product maintenance."
-      />
+  eyebrow="Contact"
+  title="Let's build your next frontend project"
+  description="Available for responsive websites, React & Next.js applications, modern UI development, landing pages, dashboards, and long-term frontend collaboration."
+/>
       <section className="section compact-section contact-page-grid">
         <div className="contact-panel contact-main depth-panel">
           <p className="eyebrow">
@@ -24,18 +24,14 @@ export default function ContactPage() {
           </p>
           <h2>Tell me what you want to build. I will help shape the system.</h2>
           <p className="contact-intro">
-            Share your idea, workflow, stack preference, deadline, or existing app problem. I can help with planning,
-            frontend, backend, deployment, automation, and ongoing product support.
-          </p>
+  Share your project idea, design, feature requirements, or frontend challenges. I can help build responsive, high-performance React and Next.js applications with modern UI, clean code, and an excellent user experience.
+</p>
           <div className="contact-actions">
             <a className="primary-btn" href={`mailto:${profile.email}`}>
               <Send size={18} /> Email Me
             </a>
             <a className="ghost-btn" href={`https://wa.me/88${profile.whatsapp}`} target="_blank" rel="noreferrer">
               WhatsApp <ArrowUpRight size={17} />
-            </a>
-            <a className="ghost-btn" href={profile.upwork} target="_blank" rel="noreferrer">
-              Upwork <ArrowUpRight size={17} />
             </a>
             <a className="ghost-btn" href={profile.fiverr} target="_blank" rel="noreferrer">
               Fiverr <ArrowUpRight size={17} />
@@ -71,13 +67,7 @@ export default function ContactPage() {
                 {profile.whatsapp}
               </span>
             </a>
-            <a className="contact-row" href={profile.upwork} target="_blank" rel="noreferrer">
-              <BriefcaseBusiness size={18} />
-              <span>
-                <small>Upwork</small>
-                View Profile
-              </span>
-            </a>
+            
             <a className="contact-row" href={profile.fiverr} target="_blank" rel="noreferrer">
               <BriefcaseBusiness size={18} />
               <span>

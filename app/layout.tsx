@@ -6,9 +6,9 @@ import "./globals.css";
 import "./card-animations.css";
 
 export const metadata: Metadata = {
-  title: "Mohammad Shah Israil | Full Stack Developer",
-  description:
-    "Portfolio of Mohammad Shah Israil, a full stack developer specializing in MERN, PERN, DevOps, VPS, cloud, AI, AWS, SaaS and business systems.",
+  title: "Sheikh Salman Sadi | FrontendDeveloper",
+ description:
+      "Working on scalable web applications, business dashboards, backend APIs, deployment, and production support.",
   metadataBase: new URL("https://devshahisrail.com"),
 };
 

@@ -66,8 +66,8 @@ export function AboutSection() {
           <img src="/images/BackyardCricketBatBallStarterKit11.png" alt="Mohammad Shah Israil" />
         </div>
         <div className="about-image-meta">
-          <strong>Mohammad Shah Israil</strong>
-          <span>Full Stack Developer</span>
+          <strong>Sheikh Salman Sadi</strong>
+          <span>Frontend Developer</span>
         </div>
         <div className="about-image-lines">
           <span />
@@ -87,13 +87,14 @@ export function AboutDetailsSection() {
       Icon: LayoutDashboard,
     },
     {
-      title: "Modern Stack",
-      description: "React, Next.js, Node.js, MongoDB, PostgreSQL, API design, deployment, and production support.",
-      Icon: Code2,
-    },
+  title: "Modern Frontend Stack",
+  description:
+    "React, Next.js, TypeScript,JavaScript , Tailwind CSS, responsive UI, and performance-focused development.",
+  Icon: Code2,
+},
     {
       title: "Delivery Support",
-      description: "Planning, clean implementation, server setup, bug fixing, automation, and long-term maintenance.",
+      description: "Planning, clean implementation,  bug fixing, automation, and long-term maintenance.",
       Icon: Rocket,
     },
   ];

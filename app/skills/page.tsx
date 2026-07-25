@@ -6,9 +6,8 @@ export default function SkillsPage() {
     <main className="page-main">
       <PageHero
         eyebrow="Skills"
-        title="Full stack, cloud, AI and automation toolkit"
-        description="A practical engineering stack for frontend, backend, database, DevOps, VPS, AWS, payment systems, SaaS dashboards, AI workflows, and Electron desktop applications."
-      />
+title="Modern frontend development toolkit"
+description="Focused on building fast, responsive, and accessible web applications with React, Next.js, TypeScript, Tailwind CSS, modern UI libraries, and performance-driven frontend development."/>
       <section className="section compact-section">
         <SkillsSection />
       </section>

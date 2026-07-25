@@ -22,7 +22,7 @@ export function Navbar() {
     <header className="site-header">
       <nav className="nav">
         <Link className="brand" href="/" aria-label="Home">
-          <span>MSI</span>
+          <span>SK</span>
           <strong>{profile.domain}</strong>
         </Link>
         <div className="nav-links">

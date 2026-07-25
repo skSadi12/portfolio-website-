@@ -1,28 +1,38 @@
 import Link from "next/link";
-import { ArrowUpRight, Bot, Braces, CheckCircle2, Code2, LayoutDashboard, Rocket, Server, Sparkles } from "lucide-react";
+import { ArrowUpRight, Bot, Braces, CheckCircle2, Code2, Palette, Smartphone, LayoutDashboard, Rocket, Server, Sparkles } from "lucide-react";
 import { profile } from "@/data/portfolio";
 import { PageTransition, SectionAnimation, StaggerContainer, StaggerItem } from "@/components/PageTransition";
 import { lazy, Suspense } from "react";
 
+
 const homeServices = [
   {
-    title: "Full Stack Web Apps",
-    description: "Modern React, Next.js, Node.js, API, authentication, dashboards, and business workflows.",
+    title: "React & Next.js",
+    description:
+      "Build fast, responsive, and SEO-friendly web applications with modern React and Next.js.",
     Icon: Code2,
   },
   {
-    title: "SaaS & Admin Systems",
-    description: "Role-based dashboards, subscriptions, reports, payment flows, and production-ready panels.",
-    Icon: LayoutDashboard,
+    title: "Modern UI Development",
+    description:
+      "Create clean, interactive interfaces using Tailwind CSS, Shadcn UI, and Framer Motion.",
+    Icon: Palette,
   },
   {
-    title: "AI Automation",
-    description: "Lead tools, formula generators, smart workflows, content helpers, and practical AI features.",
-    Icon: Bot,
+    title: "Responsive Web Design",
+    description:
+      "Develop mobile-first, pixel-perfect layouts that deliver a seamless experience on every device.",
+    Icon: Smartphone,
   },
 ];
-
-const stackItems = ["React", "Next.js", "Node.js", "MongoDB", "PostgreSQL", "AWS / VPS"];
+const stackItems = [
+  "React.js",
+  "Next.js",
+  "TypeScript",
+  "Tailwind CSS",
+  "Shadcn UI",
+  "JavaScript",
+];
 
 export default function Home() {
   return (
@@ -31,7 +41,7 @@ export default function Home() {
         <section className="home-hero">
         <div className="hero-copy">
           <p className="eyebrow">
-            <Sparkles size={16} /> Professional Full Stack Developer
+            <Sparkles size={16} /> Professional Frontend Developer
           </p>
           <h1>{profile.name}</h1>
           <h2>{profile.title}</h2>
@@ -54,8 +64,8 @@ export default function Home() {
               <span>Project Types</span>
             </div>
             <div>
-              <strong>Level 2</strong>
-              <span>Fiverr Seller</span>
+              <strong>New</strong>
+              <span>Fiver Seller</span>
             </div>
           </div>
         </div>
@@ -63,7 +73,7 @@ export default function Home() {
         <div className="hero-visual" aria-label="Professional developer profile">
           <div className="profile-shell">
             <div className="profile-photo">
-              <img src="/images/BackyardCricketBatBallStarterKit11.png" alt="Mohammad Shah Israil - Full Stack Developer" />
+              <img src="/images/BackyardCricketBatBallStarterKit11.png" alt="sk sadi - Frontend Developer" />
             </div>
           </div>
         </div>
